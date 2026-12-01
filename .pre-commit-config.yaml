@@ -8,7 +8,7 @@ repos:
   - id: django-upgrade
     args: [--target-version, "4.2"]
 - repo: https://github.com/streetsidesoftware/cspell-cli
-  rev: v10.4.1
+  rev: v10.5.0
   hooks:
   - id: cspell
     files: \.(md|rst)$
