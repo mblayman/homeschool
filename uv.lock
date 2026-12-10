@@ -493,14 +493,14 @@ wheels = [
 
 [[package]]
 name = "django-tz-detect"
-version = "0.7.2"
+version = "0.7.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5e/fe/61700b3d16a53130578d6d37175a59a9d1578467d00c85772ed19e2c8f67/django_tz_detect-0.7.2.tar.gz", hash = "sha256:e5457e04fcfe6221532c0dad704a95978adc17c74b366613c70b289a8190fa8b", size = 18167, upload-time = "2026-11-13T15:38:46.673Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a3/8c/dff908cc8b03f8c91d82560bde80311b497bf0ec5defcf7bddf344874851/django_tz_detect-0.7.3.tar.gz", hash = "sha256:301ed798bd060c95c8635dd00fc8dec5bd3065a945b7b1f6411e5d358f931909", size = 18320, upload-time = "2026-12-02T12:07:22.641Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6a/d4/ef9df90e939cf437bf6cc6944138cba8350058c6c93c1cc36caf5de8f69b/django_tz_detect-0.7.2-py3-none-any.whl", hash = "sha256:6059ce8e4232d303b57ae51d3a106bb02c90e9903774396900103de2702b81dc", size = 14687, upload-time = "2026-11-13T15:38:45.166Z" },
+    { url = "https://files.pythonhosted.org/packages/50/56/06300ed0829b21e312cfc2653d824a87e651a38f78166867be0a2d5db7fb/django_tz_detect-0.7.3-py3-none-any.whl", hash = "sha256:1edb8a92c3a268aef4491ad734eefbbe05d6a606cb1c6b55809b9016c9c7ac60", size = 14772, upload-time = "2026-12-02T12:07:21.451Z" },
 ]
 
 [[package]]
@@ -699,7 +699,7 @@ requires-dist = [
     { name = "django-sesame", specifier = "==3.2.5" },
     { name = "django-simple-history", specifier = "==3.13.0" },
     { name = "django-storages", specifier = "==1.14.6" },
-    { name = "django-tz-detect", specifier = "==0.7.2" },
+    { name = "django-tz-detect", specifier = "==0.7.3" },
     { name = "django-waffle", specifier = "==5.0.0" },
     { name = "environs", specifier = "==15.2.0" },
     { name = "gunicorn", specifier = "==26.2.0" },
