@@ -526,15 +526,15 @@ wheels = [
 
 [[package]]
 name = "environs"
-version = "15.2.0"
+version = "15.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "marshmallow" },
     { name = "python-dotenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/94/1d/eaf85ea68976560b74eb2449baf43b5ec020db4960e56b1143b83703524f/environs-15.2.0.tar.gz", hash = "sha256:1bfc0d32b43692f28a6e294ad2b69903d43a214672ebcf3124a66d66b52b2418", size = 36816, upload-time = "2026-08-29T19:38:57.49Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/93/77/da92c48d3185cd1701506d4a996cbd2fcc5363c19f1368608d2f31ed71dc/environs-15.3.0.tar.gz", hash = "sha256:e58b0b6c3e3e181c9d2488f98cdc2e8533c94e9b92431e04efd7affc1ffee8b6", size = 37823, upload-time = "2026-12-08T05:10:30.042Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7f/0e/47b55c623e8062fc64c16306ed7fde823e992452953a395220d209b7a208/environs-15.2.0-py3-none-any.whl", hash = "sha256:3e460fda6b3c29ebf9add476f55f4977018d00071cac1a62f4399e35b8d28c7a", size = 17393, upload-time = "2026-08-29T19:38:56.39Z" },
+    { url = "https://files.pythonhosted.org/packages/77/98/86b0636a2aa3cd0385fee35d5bbffceb3010b8f784b97067bf02be05b2bc/environs-15.3.0-py3-none-any.whl", hash = "sha256:80794a1be55c6706fbceec1d5f52339ce981227d24c71dae02e4fd022686c63e", size = 17664, upload-time = "2026-12-08T05:10:28.593Z" },
 ]
 
 [[package]]
@@ -701,7 +701,7 @@ requires-dist = [
     { name = "django-storages", specifier = "==1.14.6" },
     { name = "django-tz-detect", specifier = "==0.7.3" },
     { name = "django-waffle", specifier = "==5.0.0" },
-    { name = "environs", specifier = "==15.2.0" },
+    { name = "environs", specifier = "==15.3.0" },
     { name = "gunicorn", specifier = "==27.0.1" },
     { name = "hashids", specifier = "==1.3.1" },
     { name = "huey", specifier = "==3.5.5" },
