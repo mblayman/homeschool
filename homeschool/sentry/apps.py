@@ -47,5 +47,4 @@ class SentryConfig(AppConfig):
                 DjangoIntegration(),
             ],
             traces_sampler=traces_sampler,
-            send_default_pii=True,
         )
